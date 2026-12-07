@@ -740,6 +740,10 @@ address a {
     line-height: 24px;
 }
 
+.spec-table abbr {
+    text-decoration: none;
+}
+
 /* Footer */
 .site-footer {
     padding-block: var(--space-12);
